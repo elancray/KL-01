@@ -1,0 +1,6 @@
+Redaction rules for KL-01 public clean release:
+- Keep: public name (Éric Lancray) and alias (KL-01)
+- Keep: phrase fondatrice
+- Remove: all addresses, phone numbers, emails, dossier numbers, ID scans, banking details, biometrics
+- Replace sensitive with [REDACTED]
+- Keep hashes, CIDs, horodatage
